@@ -6,8 +6,8 @@
   "en": "Anthropic's official skills (documents, sheets, slides). A safe starting point.",
   "caution": "",
   "ar_caution": "",
-  "stars": 204119,
-  "updated": "2026-12-03",
+  "stars": 204464,
+  "updated": "2026-12-04",
   "archived": false,
   "url": "https://github.com/anthropics/skills",
   "rank": 1
@@ -19,8 +19,8 @@
   "en": "Researches any topic across Reddit, YouTube and the web and summarizes the last 30 days. Useful for market research.",
   "caution": "",
   "ar_caution": "",
-  "stars": 80344,
-  "updated": "2026-12-03",
+  "stars": 80760,
+  "updated": "2026-12-04",
   "archived": false,
   "url": "https://github.com/mvanhorn/last30days-skill",
   "rank": 2
@@ -32,11 +32,24 @@
   "en": "Skill pack for copywriting, pricing, landing pages, emails and launches.",
   "caution": "",
   "ar_caution": "",
-  "stars": 64239,
-  "updated": "2026-12-03",
+  "stars": 64402,
+  "updated": "2026-12-05",
   "archived": false,
   "url": "https://github.com/coreyhaines31/marketingskills",
   "rank": 3
+ },
+ {
+  "repo": "twentyhq/twenty",
+  "cat": "marketing",
+  "ar": "نظام CRM مفتوح المصدر بديل لـ Salesforce، مبني إن الذكاء الاصطناعي يشتغل جواه. تدير بيه العملاء والفرص والمتابعات بدل اشتراك شهري.",
+  "en": "Open-source Salesforce alternative: companies, people, opportunities and pipelines, built with AI in mind.",
+  "caution": "",
+  "ar_caution": "",
+  "stars": 61897,
+  "updated": "2026-12-04",
+  "archived": false,
+  "url": "https://github.com/twentyhq/twenty",
+  "rank": 4
  },
  {
   "repo": "anthropics/knowledge-work-plugins",
@@ -45,11 +58,11 @@
   "en": "Official Anthropic plugins for office and marketing work (campaign plans, reports).",
   "caution": "",
   "ar_caution": "",
-  "stars": 37591,
-  "updated": "2026-12-03",
+  "stars": 37611,
+  "updated": "2026-12-05",
   "archived": false,
   "url": "https://github.com/anthropics/knowledge-work-plugins",
-  "rank": 4
+  "rank": 5
  },
  {
   "repo": "AgriciDaniel/claude-seo",
@@ -58,11 +71,37 @@
   "en": "Audits live-site SEO and suggests improvements.",
   "caution": "",
   "ar_caution": "",
-  "stars": 34546,
+  "stars": 34707,
   "updated": "2026-12-01",
   "archived": false,
   "url": "https://github.com/AgriciDaniel/claude-seo",
-  "rank": 5
+  "rank": 6
+ },
+ {
+  "repo": "plausible/analytics",
+  "cat": "marketing",
+  "ar": "تحليلات مواقع خفيفة تحترم الخصوصية ومن غير كوكيز، بديل لجوجل أناليتيكس، وتقدر تستضيفها على سيرفرك.",
+  "en": "Lightweight, privacy-first, cookie-free web analytics as a Google Analytics alternative; self-hostable.",
+  "caution": "",
+  "ar_caution": "",
+  "stars": 30007,
+  "updated": "2026-12-04",
+  "archived": false,
+  "url": "https://github.com/plausible/analytics",
+  "rank": 7
+ },
+ {
+  "repo": "every-app/open-seo",
+  "cat": "marketing",
+  "ar": "بديل مفتوح المصدر لـ Semrush و Ahrefs: أبحاث كلمات مفتاحية، تتبع الترتيب، وتحليل المنافسين، وتقدر تستضيفه بنفسك.",
+  "en": "Open-source Semrush/Ahrefs alternative for keyword research, rank tracking and competitor analysis.",
+  "caution": "",
+  "ar_caution": "",
+  "stars": 29664,
+  "updated": "2026-12-05",
+  "archived": false,
+  "url": "https://github.com/every-app/open-seo",
+  "rank": 8
  },
  {
   "repo": "eyaltoledano/claude-task-master",
@@ -71,11 +110,11 @@
   "en": "Breaks a software project into tasks and manages them with AI.",
   "caution": "",
   "ar_caution": "",
-  "stars": 28601,
+  "stars": 28594,
   "updated": "2026-12-02",
   "archived": false,
   "url": "https://github.com/eyaltoledano/claude-task-master",
-  "rank": 6
+  "rank": 9
  },
  {
   "repo": "zhouxiaoka/autoclip",
@@ -84,11 +123,11 @@
   "en": "Cuts long videos into short subtitled clips ready to post. For content creators.",
   "caution": "",
   "ar_caution": "",
-  "stars": 21718,
-  "updated": "2026-12-04",
+  "stars": 22147,
+  "updated": "2026-12-05",
   "archived": false,
   "url": "https://github.com/zhouxiaoka/autoclip",
-  "rank": 7
+  "rank": 10
  },
  {
   "repo": "AgriciDaniel/claude-ads",
@@ -97,11 +136,24 @@
   "en": "Claude Code skills that audit ad campaigns and write/create ads (Meta and others).",
   "caution": "",
   "ar_caution": "",
-  "stars": 11522,
+  "stars": 11543,
   "updated": "2026-12-02",
   "archived": false,
   "url": "https://github.com/AgriciDaniel/claude-ads",
-  "rank": 8
+  "rank": 11
+ },
+ {
+  "repo": "Ryze-AI-Adgent/marketing-engineering-skills",
+  "cat": "marketing",
+  "ar": "٤٩ مهارة تسويق مجانية لـ Claude Code: جوجل أدز، ميتا أدز، SEO وتحليلات.",
+  "en": "49 free marketing skills for Claude Code covering Google Ads, Meta Ads, SEO and analytics.",
+  "caution": "The repo has no license file, and its homepage promotes the author's paid MCP service.",
+  "ar_caution": "الريبو مافيهوش ملف ترخيص واضح، وصفحته بتوجّه لخدمة MCP مدفوعة بتاعة صاحبه.",
+  "stars": 8945,
+  "updated": "2026-12-03",
+  "archived": false,
+  "url": "https://github.com/Ryze-AI-Adgent/marketing-engineering-skills",
+  "rank": 12
  },
  {
   "repo": "gosom/google-maps-scraper",
@@ -110,11 +162,11 @@
   "en": "Scrapes business data from Google Maps (name, phone, website) into CSV.",
   "caution": "Scraping Google Maps goes against Google's terms of service and can get IPs or accounts blocked. Check legality in your country.",
   "ar_caution": "سحب بيانات خرائط جوجل ضد شروط جوجل وقد يؤدي لحظر الحساب أو الـ IP. راجع القانون في بلدك.",
-  "stars": 8607,
-  "updated": "2026-11-28",
+  "stars": 8625,
+  "updated": "2026-12-04",
   "archived": false,
   "url": "https://github.com/gosom/google-maps-scraper",
-  "rank": 9
+  "rank": 13
  },
  {
   "repo": "ethanplusai/sellbird",
@@ -123,11 +175,11 @@
   "en": "Finds companies and decision makers, writes, sends and answers cold emails. Nothing is sent without your approval.",
   "caution": "Cold email carries anti-spam and terms-of-service risk.",
   "ar_caution": "الإيميلات الباردة فيها مخاطرة قانونية ومخالفة شروط الخدمة.",
-  "stars": 8163,
-  "updated": "2026-12-03",
+  "stars": 8378,
+  "updated": "2026-12-04",
   "archived": false,
   "url": "https://github.com/ethanplusai/sellbird",
-  "rank": 10
+  "rank": 14
  },
  {
   "repo": "eracle/OpenOutreach",
@@ -136,23 +188,49 @@
   "en": "Describe your product; it finds fitting people and contacts them. Leads come from a paid provider.",
   "caution": "Automated outreach risks account bans and anti-spam or privacy law violations.",
   "ar_caution": "المراسلة الآلية قد تسبب حظر الحسابات ومخالفة قوانين الخصوصية ومكافحة الرسائل المزعجة.",
-  "stars": 3939,
-  "updated": "2026-12-03",
+  "stars": 3946,
+  "updated": "2026-12-05",
   "archived": false,
   "url": "https://github.com/eracle/OpenOutreach",
-  "rank": 11
+  "rank": 15
  },
  {
-  "repo": "sachacoldiq/ColdIQ-s-GTM-Skills",
+  "repo": "ChatbotXIO/ChatbotX",
+  "cat": "leads",
+  "ar": "بديل مفتوح المصدر لـ ManyChat: شات بوت لواتساب وفيسبوك وإنستجرام وتيك توك، بيرد على العملاء ويجمع الليدز.",
+  "en": "Open-source ManyChat alternative: AI chatbot across WhatsApp, Facebook, Instagram and TikTok.",
+  "caution": "WhatsApp automation has to follow WhatsApp Business policy or the number can get banned.",
+  "ar_caution": "أتمتة واتساب لازم تلتزم بسياسة واتساب للأعمال، وإلا الرقم ممكن يتقفل.",
+  "stars": 1351,
+  "updated": "2026-12-05",
+  "archived": false,
+  "url": "https://github.com/ChatbotXIO/ChatbotX",
+  "rank": 16
+ },
+ {
+  "repo": "warmbly/warmbly",
+  "cat": "leads",
+  "ar": "أداة مفتوحة المصدر لإيميلات B2B الباردة وتسخين الدومين قبل الإرسال.",
+  "en": "Open-source B2B cold outreach and email warmup service.",
+  "caution": "Cold email must follow sending rules (SPF/DKIM, volume limits, opt-out) or your domain gets blocked.",
+  "ar_caution": "الإيميل البارد لازم يلتزم بقواعد الإرسال (SPF/DKIM وحدود الحجم وإلغاء الاشتراك)، وإلا الدومين بتاعك يتوقف.",
+  "stars": 1147,
+  "updated": "2026-12-04",
+  "archived": false,
+  "url": "https://github.com/warmbly/warmbly",
+  "rank": 17
+ },
+ {
+  "repo": "Cold-IQ/ColdIQ-s-GTM-Skills",
   "cat": "marketing",
   "ar": "قوالب للبيع B2B وكتابة إيميلات باردة للعملاء.",
   "en": "B2B sales templates and cold-email writing skills.",
   "caution": "Cold email can breach anti-spam laws and provider terms. Get consent and follow local law.",
   "ar_caution": "الإيميلات الباردة قد تخالف قوانين مكافحة الرسائل المزعجة وشروط مزودي البريد. التزم بالموافقة والقانون.",
-  "stars": 332,
+  "stars": 333,
   "updated": "2026-11-04",
   "archived": false,
   "url": "https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills",
-  "rank": 12
+  "rank": 18
  }
 ]
