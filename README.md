@@ -1,6 +1,6 @@
 # فهرس مشاريع GitHub القوية | Strong GitHub Projects Catalog
 
-آخر تحديث / Last updated: 2026-12-17. النجوم والترتيب تتحدث يومياً. Stars and ranks refresh daily.
+آخر تحديث / Last updated: 2026-12-18. النجوم والترتيب تتحدث يومياً. Stars and ranks refresh daily.
 
 > ⚠️ المشاريع لم تُجرَّب. اقرأ الكود قبل التثبيت. Projects are untested: read the code before installing.
 
@@ -8,42 +8,43 @@
 
 | # | Project | ⭐ Stars | Updated | Category |
 |---|---|---|---|---|
-| 1 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214,399 | 2026-12-17 | Business & marketing |
-| 2 | [anthropics/skills](https://github.com/anthropics/skills) | 208,804 | 2026-12-04 | Coding & skills |
-| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 164,655 | 2026-12-17 | Business & marketing |
-| 4 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,462 | 2026-12-17 | Leads, sales & content |
-| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 108,883 | 2026-12-17 | Leads, sales & content |
-| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 85,150 | 2026-12-16 | Coding & skills |
-| 7 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 66,776 | 2026-12-16 | Business & marketing |
-| 8 | [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65,747 | 2026-12-16 | Business & marketing |
-| 9 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 62,333 | 2026-12-17 | Business & marketing |
-| 10 | [odoo/odoo](https://github.com/odoo/odoo) | 56,537 | 2026-12-17 | Business & marketing |
-| 11 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41,568 | 2026-12-17 | Leads, sales & content |
-| 12 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,323 | 2026-12-16 | Business & marketing |
-| 13 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36,067 | 2026-12-16 | Business & marketing |
-| 14 | [every-app/open-seo](https://github.com/every-app/open-seo) | 30,796 | 2026-12-15 | Business & marketing |
-| 15 | [plausible/analytics](https://github.com/plausible/analytics) | 30,124 | 2026-12-17 | Business & marketing |
-| 16 | [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 28,630 | 2026-12-15 | Coding & skills |
-| 17 | [knadh/listmonk](https://github.com/knadh/listmonk) | 24,728 | 2026-12-17 | Business & marketing |
-| 18 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 24,383 | 2026-12-17 | Leads, sales & content |
-| 19 | [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) | 17,899 | 2026-12-17 | Leads, sales & content |
-| 20 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 11,840 | 2026-12-13 | Ads |
-| 21 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | 11,651 | 2026-12-15 | Leads, sales & content |
-| 22 | [mautic/mautic](https://github.com/mautic/mautic) | 11,235 | 2026-12-16 | Business & marketing |
-| 23 | [akaunting/akaunting](https://github.com/akaunting/akaunting) | 10,386 | 2026-12-16 | Business & marketing |
-| 24 | [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9,625 | 2026-12-03 | Business & marketing |
-| 25 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 9,486 | 2026-12-07 | Business & marketing |
-| 26 | [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) | 8,810 | 2026-12-04 | Leads, sales & content |
-| 27 | [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | 4,298 | 2026-12-14 | Business & marketing |
-| 28 | [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) | 4,062 | 2026-12-15 | Leads, sales & content |
-| 29 | [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) | 1,621 | 2026-12-14 | Business & marketing |
-| 30 | [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,422 | 2026-12-17 | Leads, sales & content |
-| 31 | [warmbly/warmbly](https://github.com/warmbly/warmbly) | 1,259 | 2026-12-16 | Leads, sales & content |
-| 32 | [Cold-IQ/ColdIQ-s-GTM-Skills](https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills) | 341 | 2026-11-04 | Business & marketing |
+| 1 | [n8n-io/n8n](https://github.com/n8n-io/n8n) | 214,500 | 2026-12-18 | Business & marketing |
+| 2 | [anthropics/skills](https://github.com/anthropics/skills) | 209,148 | 2026-12-17 | Coding & skills |
+| 3 | [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 165,056 | 2026-12-17 | Business & marketing |
+| 4 | [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) | 149,606 | 2026-12-17 | Leads, sales & content |
+| 5 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 109,733 | 2026-12-18 | Leads, sales & content |
+| 6 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 85,434 | 2026-12-18 | Coding & skills |
+| 7 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 66,940 | 2026-12-17 | Business & marketing |
+| 8 | [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65,752 | 2026-12-17 | Business & marketing |
+| 9 | [twentyhq/twenty](https://github.com/twentyhq/twenty) | 62,373 | 2026-12-18 | Business & marketing |
+| 10 | [odoo/odoo](https://github.com/odoo/odoo) | 56,553 | 2026-12-18 | Business & marketing |
+| 11 | [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) | 41,617 | 2026-12-18 | Leads, sales & content |
+| 12 | [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) | 38,397 | 2026-12-17 | Business & marketing |
+| 13 | [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) | 36,150 | 2026-12-16 | Business & marketing |
+| 14 | [every-app/open-seo](https://github.com/every-app/open-seo) | 30,872 | 2026-12-15 | Business & marketing |
+| 15 | [plausible/analytics](https://github.com/plausible/analytics) | 30,138 | 2026-12-18 | Business & marketing |
+| 16 | [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) | 28,632 | 2026-12-15 | Coding & skills |
+| 17 | [knadh/listmonk](https://github.com/knadh/listmonk) | 24,739 | 2026-12-17 | Business & marketing |
+| 18 | [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 24,453 | 2026-12-17 | Leads, sales & content |
+| 19 | [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) | 17,909 | 2026-12-18 | Leads, sales & content |
+| 20 | [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) | 11,869 | 2026-12-13 | Ads |
+| 21 | [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) | 11,751 | 2026-12-17 | Leads, sales & content |
+| 22 | [mautic/mautic](https://github.com/mautic/mautic) | 11,243 | 2026-12-17 | Business & marketing |
+| 23 | [akaunting/akaunting](https://github.com/akaunting/akaunting) | 10,389 | 2026-12-17 | Business & marketing |
+| 24 | [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) | 9,722 | 2026-12-03 | Business & marketing |
+| 25 | [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) | 9,560 | 2026-12-07 | Business & marketing |
+| 26 | [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) | 8,823 | 2026-12-04 | Leads, sales & content |
+| 27 | [n8n-io/nod](https://github.com/n8n-io/nod) | 7,704 | 2026-12-18 | Business & marketing |
+| 28 | [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) | 4,306 | 2026-12-14 | Business & marketing |
+| 29 | [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) | 4,067 | 2026-12-15 | Leads, sales & content |
+| 30 | [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) | 1,628 | 2026-12-14 | Business & marketing |
+| 31 | [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) | 1,425 | 2026-12-18 | Leads, sales & content |
+| 32 | [warmbly/warmbly](https://github.com/warmbly/warmbly) | 1,261 | 2026-12-17 | Leads, sales & content |
+| 33 | [Cold-IQ/ColdIQ-s-GTM-Skills](https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills) | 341 | 2026-11-04 | Business & marketing |
 
 ## 📢 الإعلانات | Ads
 
-### #20 [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) ⭐ 11,840
+### #20 [AgriciDaniel/claude-ads](https://github.com/AgriciDaniel/claude-ads) ⭐ 11,869
 
 مهارات لـ Claude Code تدقق حملاتك الإعلانية وتكتب وتنشئ إعلانات (ميتا وغيرها).
 
@@ -54,19 +55,19 @@ Last updated: 2026-12-13
 
 ## 💼 بيزنس وتسويق | Business & marketing
 
-### #1 [n8n-io/n8n](https://github.com/n8n-io/n8n) ⭐ 214,399
+### #1 [n8n-io/n8n](https://github.com/n8n-io/n8n) ⭐ 214,500
 
 منصة أتمتة تربط تطبيقاتك ببعض (إيميل، شيتات، واتساب، CRM) من غير كود، ومعاها خطوات ذكاء اصطناعي. بديل لـ Zapier وتقدر تستضيفها بنفسك.
 
 Workflow automation that connects your apps (email, sheets, WhatsApp, CRM) with AI steps; a self-hostable Zapier alternative.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ⚠️ الترخيص مش مفتوح بالكامل (Sustainable Use License)، اقرأ شروطه قبل الاستخدام التجاري.
 
 ⚠️ Caution: Not fully open source: it uses a Sustainable Use License, so read the terms before commercial use.
 
-### #3 [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 164,655
+### #3 [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) ⭐ 165,056
 
 مهارة للـ AI بتديه حس التصميم: تعمل بيها صفحات هبوط وواجهات شكلها احترافي بدل القوالب الجاهزة.
 
@@ -78,51 +79,51 @@ Last updated: 2026-12-17
 
 ⚠️ Caution: A skill pack for coding agents, not a program you install and run on its own.
 
-### #7 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ⭐ 66,776
+### #7 [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) ⭐ 66,940
 
 مجموعة مهارات للكتابة الإعلانية والتسعير وصفحات الهبوط والإيميلات والإطلاقات.
 
 Skill pack for copywriting, pricing, landing pages, emails and launches.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
-### #8 [nocodb/nocodb](https://github.com/nocodb/nocodb) ⭐ 65,747
+### #8 [nocodb/nocodb](https://github.com/nocodb/nocodb) ⭐ 65,752
 
 بديل مفتوح المصدر لـ Airtable: تحوّل شيت أو قاعدة بيانات لواجهة ويب تدير بيها العملاء والمخزون والشغل اليومي.
 
 Open-source Airtable alternative: turn a spreadsheet or database into a web app for customers, inventory and daily ops.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
-### #9 [twentyhq/twenty](https://github.com/twentyhq/twenty) ⭐ 62,333
+### #9 [twentyhq/twenty](https://github.com/twentyhq/twenty) ⭐ 62,373
 
 نظام CRM مفتوح المصدر بديل لـ Salesforce، مبني إن الذكاء الاصطناعي يشتغل جواه. تدير بيه العملاء والفرص والمتابعات بدل اشتراك شهري.
 
 Open-source Salesforce alternative: companies, people, opportunities and pipelines, built with AI in mind.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
-### #10 [odoo/odoo](https://github.com/odoo/odoo) ⭐ 56,537
+### #10 [odoo/odoo](https://github.com/odoo/odoo) ⭐ 56,553
 
 حزمة برامج إدارة شركة كاملة: محاسبة، مخزون، مبيعات، CRM، ومتجر أونلاين، وكلها مترابطة. النسخة المجتمعية مجانية.
 
 A full business suite: accounting, inventory, sales, CRM and an online store, all connected. The community edition is free.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ⚠️ الخطط المستضافة بفلوس لكل مستخدم: على odoo.com النهاردة خطط كل التطبيقات بتبدأ من حوالي ٣٥ دولار كندي للمستخدم في الشهر، والمجاني تطبيق واحد بس في النسخة المستضافة.
 
 ⚠️ Caution: Hosted plans are paid per user: on odoo.com today the all-apps plans start around 35 CAD/user/month; only one app is free on the hosted version.
 
-### #12 [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) ⭐ 38,323
+### #12 [anthropics/knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) ⭐ 38,397
 
 إضافات رسمية من Anthropic لشغل المكتب والتسويق (خطط حملات وتقارير).
 
 Official Anthropic plugins for office and marketing work (campaign plans, reports).
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
-### #13 [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) ⭐ 36,067
+### #13 [AgriciDaniel/claude-seo](https://github.com/AgriciDaniel/claude-seo) ⭐ 36,150
 
 يدقق السيو لموقعك الحي ويقترح تحسينات.
 
@@ -130,7 +131,7 @@ Audits live-site SEO and suggests improvements.
 
 Last updated: 2026-12-16
 
-### #14 [every-app/open-seo](https://github.com/every-app/open-seo) ⭐ 30,796
+### #14 [every-app/open-seo](https://github.com/every-app/open-seo) ⭐ 30,872
 
 بديل مفتوح المصدر لـ Semrush و Ahrefs: أبحاث كلمات مفتاحية، تتبع الترتيب، وتحليل المنافسين، وتقدر تستضيفه بنفسك.
 
@@ -138,15 +139,15 @@ Open-source Semrush/Ahrefs alternative for keyword research, rank tracking and c
 
 Last updated: 2026-12-15
 
-### #15 [plausible/analytics](https://github.com/plausible/analytics) ⭐ 30,124
+### #15 [plausible/analytics](https://github.com/plausible/analytics) ⭐ 30,138
 
 تحليلات مواقع خفيفة تحترم الخصوصية ومن غير كوكيز، بديل لجوجل أناليتيكس، وتقدر تستضيفها على سيرفرك.
 
 Lightweight, privacy-first, cookie-free web analytics as a Google Analytics alternative; self-hostable.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
-### #17 [knadh/listmonk](https://github.com/knadh/listmonk) ⭐ 24,728
+### #17 [knadh/listmonk](https://github.com/knadh/listmonk) ⭐ 24,739
 
 أداة تستضيفها بنفسك لإدارة قوائم البريد والنيوزليتر، سريعة وخفيفة، بديل لـ Mailchimp.
 
@@ -158,27 +159,27 @@ Last updated: 2026-12-17
 
 ⚠️ Caution: Bulk email must follow anti-spam rules (consent, working unsubscribe) or providers will block you.
 
-### #22 [mautic/mautic](https://github.com/mautic/mautic) ⭐ 11,235
+### #22 [mautic/mautic](https://github.com/mautic/mautic) ⭐ 11,243
 
 نظام أتمتة تسويق مفتوح المصدر: حملات إيميل، مسارات أتمتة، وتتبع سلوك العملاء.
 
 Open-source marketing automation: email campaigns, automation flows and lead tracking.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
-### #23 [akaunting/akaunting](https://github.com/akaunting/akaunting) ⭐ 10,386
+### #23 [akaunting/akaunting](https://github.com/akaunting/akaunting) ⭐ 10,389
 
 برنامج محاسبة وفواتير مفتوح المصدر: فواتير، مصروفات، عملاء، وضرايب، وتقدر تستضيفه على سيرفرك.
 
 Open-source accounting and invoicing: invoices, expenses, customers and tax; self-hostable.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ⚠️ النسخة المجانية بتستضيفها بنفسك، والشركة بتبيع خطط سحابية وإضافات مدفوعة (من حوالي ٢٤ دولار في الشهر).
 
 ⚠️ Caution: The free version is self-hosted; the vendor sells paid cloud plans and add-ons (from about $24/month).
 
-### #24 [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) ⭐ 9,625
+### #24 [Ryze-AI-Adgent/marketing-engineering-skills](https://github.com/Ryze-AI-Adgent/marketing-engineering-skills) ⭐ 9,722
 
 ٤٩ مهارة تسويق مجانية لـ Claude Code: جوجل أدز، ميتا أدز، SEO وتحليلات.
 
@@ -190,7 +191,7 @@ Last updated: 2026-12-03
 
 ⚠️ Caution: The repo has no license file, and its homepage promotes the author's paid MCP service.
 
-### #25 [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) ⭐ 9,486
+### #25 [kaankiziltug/logo-design-skill](https://github.com/kaankiziltug/logo-design-skill) ⭐ 9,560
 
 مهارة تصميم لوجو لوكيل الـ AI: مبادئ التصميم، أفكار للشعار، وتنفيذ الهوية البصرية.
 
@@ -202,7 +203,19 @@ Last updated: 2026-12-07
 
 ⚠️ Caution: A skill pack for coding agents, not a standalone design app.
 
-### #27 [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) ⭐ 4,298
+### #27 [n8n-io/nod](https://github.com/n8n-io/nod) ⭐ 7,704
+
+وكيل شخصي مفتوح المصدر بجهاز خاص بيه: بيتابع الفواتير، بيجهّز مكالماتك، وبيلغي الاشتراكات التجريبية على مواقع حقيقية، ويسألك قبل ما يعمل أي خطوة. من فريق n8n.
+
+Open-source personal agent with its own computer: chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. By the n8n team.
+
+Last updated: 2026-12-18
+
+⚠️ بيشتغل على مواقع حقيقية بحساباتك؛ راجع كل خطوة بيقترحها قبل ما توافق.
+
+⚠️ Caution: It acts on live websites with your accounts; read each action it proposes before approving.
+
+### #28 [yaojingang/GEOFlow](https://github.com/yaojingang/GEOFlow) ⭐ 4,306
 
 منصة مفتوحة المصدر لمحتوى الـ GEO: تجهّز محتوى يتقرأ ويتذكر في إجابات الـ AI وتنشره على أكتر من موقع، مع فحص جودة.
 
@@ -214,7 +227,7 @@ Last updated: 2026-12-14
 
 ⚠️ Caution: Publishing AI content across many sites at scale can breach search engines' spam policies; keep quality and disclosure.
 
-### #29 [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) ⭐ 1,621
+### #30 [dansugc/reverse-engineer-marketing](https://github.com/dansugc/reverse-engineer-marketing) ⭐ 1,628
 
 بتحط لينك منافس فيطلع لك آلة التسويق بتاعته: إعلاناته المدفوعة، السوشيال، السيو، واللي بيشتغل معاه.
 
@@ -226,7 +239,7 @@ Last updated: 2026-12-14
 
 ⚠️ Caution: It gathers public ad and social data, which can breach platform terms; use it for research, not scraping at scale.
 
-### #32 [Cold-IQ/ColdIQ-s-GTM-Skills](https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills) ⭐ 341
+### #33 [Cold-IQ/ColdIQ-s-GTM-Skills](https://github.com/Cold-IQ/ColdIQ-s-GTM-Skills) ⭐ 341
 
 قوالب للبيع B2B وكتابة إيميلات باردة للعملاء.
 
@@ -241,23 +254,23 @@ Last updated: 2026-11-04
 
 ## 💻 برمجة ومهارات | Coding & skills
 
-### #2 [anthropics/skills](https://github.com/anthropics/skills) ⭐ 208,804
+### #2 [anthropics/skills](https://github.com/anthropics/skills) ⭐ 209,148
 
 المصدر الرسمي لمهارات Anthropic (مستندات، شيتات، عروض). نقطة بداية آمنة.
 
 Anthropic's official skills (documents, sheets, slides). A safe starting point.
 
-Last updated: 2026-12-04
+Last updated: 2026-12-17
 
-### #6 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 85,150
+### #6 [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) ⭐ 85,434
 
 يبحث في أي موضوع على Reddit وYouTube والويب ويلخص آخر 30 يوماً. مفيد لأبحاث السوق.
 
 Researches any topic across Reddit, YouTube and the web and summarizes the last 30 days. Useful for market research.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-18
 
-### #16 [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ⭐ 28,630
+### #16 [eyaltoledano/claude-task-master](https://github.com/eyaltoledano/claude-task-master) ⭐ 28,632
 
 يقسّم مشروعاً برمجياً إلى مهام ويديرها مع الذكاء الاصطناعي.
 
@@ -268,7 +281,7 @@ Last updated: 2026-12-15
 
 ## 🎯 ليدز ومبيعات ومحتوى | Leads, sales & content
 
-### #4 [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ⭐ 149,462
+### #4 [harry0703/MoneyPrinterTurbo](https://github.com/harry0703/MoneyPrinterTurbo) ⭐ 149,606
 
 بتديه موضوع أو كلمة مفتاحية فيطلع لك فيديو شورتس كامل: سكربت وصوت ومشاهد ومونتاج بالذكاء الاصطناعي.
 
@@ -276,23 +289,23 @@ Give it a topic or keyword and it produces a full short video: script, voiceover
 
 Last updated: 2026-12-17
 
-### #5 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ⭐ 108,883
+### #5 [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) ⭐ 109,733
 
 محرر فيديو بالذكاء الاصطناعي مفتوح المصدر من HeyGen: تعدّل فيديوهاتك أو تعمل فيديو جديد للمحتوى والإعلانات.
 
 Open-source AI video editor from HeyGen: edit your own footage or create new videos for content and ads.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
-### #11 [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 41,568
+### #11 [chatwoot/chatwoot](https://github.com/chatwoot/chatwoot) ⭐ 41,617
 
 بديل مفتوح المصدر لـ Intercom و Zendesk: صندوق واحد للشات والواتساب والإيميل ومواقع التواصل، وفريقك يرد من مكان واحد.
 
 Open-source Intercom/Zendesk alternative: one shared inbox for live chat, WhatsApp, email and social.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
-### #18 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) ⭐ 24,383
+### #18 [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) ⭐ 24,453
 
 يقص الفيديوهات الطويلة إلى مقاطع قصيرة مترجمة جاهزة للنشر. لصناع المحتوى.
 
@@ -300,31 +313,31 @@ Cuts long videos into short subtitled clips ready to post. For content creators.
 
 Last updated: 2026-12-17
 
-### #19 [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ⭐ 17,899
+### #19 [rmyndharis/OpenWA](https://github.com/rmyndharis/OpenWA) ⭐ 17,909
 
 بوابة واتساب مفتوحة المصدر تستضيفها بنفسك، بتديك API تربطه بأنظمتك وترد على العملاء آلياً.
 
 Self-hosted open-source WhatsApp API gateway for connecting your own systems and automated replies.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ⚠️ أتمتة واتساب لازم تلتزم بسياسة واتساب للأعمال، وإلا الرقم ممكن يتقفل.
 
 ⚠️ Caution: WhatsApp automation must follow WhatsApp Business policy or the number can get banned.
 
-### #21 [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) ⭐ 11,651
+### #21 [ethanplusai/sellbird](https://github.com/ethanplusai/sellbird) ⭐ 11,751
 
 يبحث عن شركات وأصحاب قرار، يكتب إيميلات باردة ويرسل ويرد. لا يُرسل شيء بدون موافقتك.
 
 Finds companies and decision makers, writes, sends and answers cold emails. Nothing is sent without your approval.
 
-Last updated: 2026-12-15
+Last updated: 2026-12-17
 
 ⚠️ الإيميلات الباردة فيها مخاطرة قانونية ومخالفة شروط الخدمة.
 
 ⚠️ Caution: Cold email carries anti-spam and terms-of-service risk.
 
-### #26 [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) ⭐ 8,810
+### #26 [gosom/google-maps-scraper](https://github.com/gosom/google-maps-scraper) ⭐ 8,823
 
 يسحب بيانات شركات من خرائط جوجل (اسم، تليفون، موقع) إلى ملف CSV.
 
@@ -336,7 +349,7 @@ Last updated: 2026-12-04
 
 ⚠️ Caution: Scraping Google Maps goes against Google's terms of service and can get IPs or accounts blocked. Check legality in your country.
 
-### #28 [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) ⭐ 4,062
+### #29 [eracle/OpenOutreach](https://github.com/eracle/OpenOutreach) ⭐ 4,067
 
 تصف منتجك فيجد ناساً مناسبين ويراسلهم. الليدز من مزود مدفوع.
 
@@ -348,25 +361,25 @@ Last updated: 2026-12-15
 
 ⚠️ Caution: Automated outreach risks account bans and anti-spam or privacy law violations.
 
-### #30 [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) ⭐ 1,422
+### #31 [ChatbotXIO/ChatbotX](https://github.com/ChatbotXIO/ChatbotX) ⭐ 1,425
 
 بديل مفتوح المصدر لـ ManyChat: شات بوت لواتساب وفيسبوك وإنستجرام وتيك توك، بيرد على العملاء ويجمع الليدز.
 
 Open-source ManyChat alternative: AI chatbot across WhatsApp, Facebook, Instagram and TikTok.
 
-Last updated: 2026-12-17
+Last updated: 2026-12-18
 
 ⚠️ أتمتة واتساب لازم تلتزم بسياسة واتساب للأعمال، وإلا الرقم ممكن يتقفل.
 
 ⚠️ Caution: WhatsApp automation has to follow WhatsApp Business policy or the number can get banned.
 
-### #31 [warmbly/warmbly](https://github.com/warmbly/warmbly) ⭐ 1,259
+### #32 [warmbly/warmbly](https://github.com/warmbly/warmbly) ⭐ 1,261
 
 أداة مفتوحة المصدر لإيميلات B2B الباردة وتسخين الدومين قبل الإرسال.
 
 Open-source B2B cold outreach and email warmup service.
 
-Last updated: 2026-12-16
+Last updated: 2026-12-17
 
 ⚠️ الإيميل البارد لازم يلتزم بقواعد الإرسال (SPF/DKIM وحدود الحجم وإلغاء الاشتراك)، وإلا الدومين بتاعك يتوقف.
 
